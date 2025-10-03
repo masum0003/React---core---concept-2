@@ -1,0 +1,101 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.click{
+  gap: 10px;
+  /* background-color: aqua; */
+  display:flex;
+  
+}
+#bobo{
+  background: goldenrod;
+  display: flex;
+  gap: 10px;
+
+}
+.counter-style{
+  border: 3px solid saddlebrown;
+  margin: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+#btn-c{
+
+  background: rgb(148, 137, 109);
+  margin-bottom: 5px;
+}
+.container-player{
+  color: #433573;
+  border: 3px solid grey;
+  border-radius: 25px;
+  padding: 25px;
+}
+.btn-container{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+   /* flex-wrap: wrap;
+   /* grid-template-columns: repeat(2, auto); */
+   /* width: 200px; */
+}
+
+#btn-1{
+     color: rgb(194, 149, 33);
+    
+}
+
+#btn-2{
+    color: rgb(181, 123, 159);
+    
+}
+
+#btn-3{
+    color: rgb(39, 80, 45);
+    
+}
+
+#btn-4{
+    color: rgb(181, 152, 138);
+    
+}
