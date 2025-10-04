@@ -66,10 +66,19 @@
 }
 .container-player{
   color: #433573;
+  border: 3px solid goldenrod;
+  border-radius: 25px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.container-bowler{
+  color: #9c89da;
   border: 3px solid grey;
   border-radius: 25px;
   padding: 25px;
 }
+
 .btn-container{
   display: flex;
   gap: 10px;

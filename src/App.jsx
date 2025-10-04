@@ -5,6 +5,7 @@ import './App.css'
  
 import Counter from './counter'
 import Batsman from './batsman'
+import Bowler from './bowler'
 
 function App() {
 
@@ -22,7 +23,7 @@ function App() {
   return (
     <>
            <h1>Vite + React</h1>
-
+            <Bowler></Bowler>
            <Batsman></Batsman>
 
           <Counter></Counter>
